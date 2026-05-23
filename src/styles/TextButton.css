@@ -1,0 +1,61 @@
+.text-button {
+  height: 32px;
+  padding: 4px 16px;
+  border: none;
+  border-radius: 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-weight: bold;
+
+  img {
+    width: 20px;
+  }
+}
+
+.text-button.white-text {
+  background: none;
+  color: white;
+
+  img {
+    filter: invert(1);
+  }
+}
+
+.text-button.grey-text {
+  background: none;
+  color: #999;
+
+  img {
+    filter: invert(0.5);
+  }
+}
+
+.text-button.white-background {
+  background-color: white;
+
+  img {
+    filter: invert(1);
+  }
+}
+
+.text-button.grey-background {
+  background-color: #1F1F1F;
+  color: white;
+
+  img {
+    filter: invert(1);
+  }
+}
+
+.text-button.white-outline {
+  background: none;
+  color: white;
+  border: 1px solid white;
+
+  img {
+    filter: invert(1);
+  }
+}
