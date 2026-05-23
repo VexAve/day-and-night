@@ -6,6 +6,7 @@ import HeaderRight from './HeaderRight';
 import AsideTop from './AsideTop';
 import Playlist from './Playlist';
 import MainTop from './MainTop';
+import MainMiddle from './MainMiddle';
 import FooterMiddle from './FooterMiddle';
 import FooterRight from './FooterRight';
 import { useState } from 'react';
@@ -36,6 +37,7 @@ function App() {
             ? <span>bruh</span> 
             : <>
               <MainTop playlist={selectedPlaylist} />
+              <MainMiddle playlist={selectedPlaylist} />
             </>
         }
       </main>
