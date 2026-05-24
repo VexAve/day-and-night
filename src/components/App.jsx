@@ -5,6 +5,7 @@ import HeaderMiddle from './HeaderMiddle';
 import HeaderRight from './HeaderRight';
 import AsideTop from './AsideTop';
 import Playlist from './Playlist';
+import Introduction from './Introduction';
 import MainTop from './MainTop';
 import MainMiddle from './MainMiddle';
 import Song from './Song';
@@ -35,7 +36,7 @@ function App() {
       <main>
         {
           selectedPlaylist === playlists[0] 
-            ? <span>bruh</span> 
+            ? <Introduction />
             : <>
               <MainTop playlist={selectedPlaylist} />
               <MainMiddle playlist={selectedPlaylist} />
