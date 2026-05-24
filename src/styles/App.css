@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  /* overflow: hidden; */
+  overflow: hidden;
 }
 
 #app {
@@ -50,6 +50,11 @@ body {
     border-radius: 8px;
 
     grid-area: main;
+
+    overflow-y: auto;
+    overscroll-behavior: none;
+
+    scrollbar-width: none;
   }
 
   footer {
