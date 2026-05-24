@@ -7,6 +7,7 @@ import AsideTop from './AsideTop';
 import Playlist from './Playlist';
 import MainTop from './MainTop';
 import MainMiddle from './MainMiddle';
+import Song from './Song';
 import FooterMiddle from './FooterMiddle';
 import FooterRight from './FooterRight';
 import { useState } from 'react';
@@ -38,6 +39,7 @@ function App() {
             : <>
               <MainTop playlist={selectedPlaylist} />
               <MainMiddle playlist={selectedPlaylist} />
+              {selectedPlaylist.songs.map((song, index) => <Song index={index + 1} song={song} />)}
             </>
         }
       </main>
