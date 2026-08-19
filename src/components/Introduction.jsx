@@ -5,9 +5,10 @@ function Introduction() {
     <div id="introduction">
       <h1>Dylan Hans</h1>
       <p>
-        Greetings, my name is Dylan Hans. I am a first-year Diploma of Computer Science student.
-        Since I know a bit of React, I decided to apply for Training Lead position.
-        Though if it turns out I'm not eligible, I hope to still be considered for Trainee position.
+        Greetings, my name is Dylan Hans. I am a 2nd-year Computer Science student.
+        You'll notice that I have used React for this website. But my knowledge in
+        React is quite limited (I only know the useState hook), which is why I
+        applied as a Trainee instead of a Training Lead.
       </p>
       <p>
         Welcome to my submission! Of course, this website is inpired by Spotify.
